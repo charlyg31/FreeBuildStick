@@ -38,7 +38,7 @@ Les modifications sont enregistrées dans CoreProtect s'il est installé.
 ## Versions testées
 
 - Paper 26.3 : WorldGuard, RedProtect, PlotSquared, BSkyBlock et CoreProtect
-- Paper 26.4.1 : RedProtect, BSkyBlock et CoreProtect
+- Paper 26.4.1 : les mêmes, avec WorldGuard 7.0.22 et FastAsyncWorldEdit 2.16.4-SNAPSHOT (la 2.15.5 ne démarre pas sur cette version)
 
 ## Compiler
 
