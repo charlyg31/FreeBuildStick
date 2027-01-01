@@ -1,0 +1,40 @@
+# Modifications autorisées. Retirez une ligne pour l'interdire.
+groupes:
+  - barrieres
+  - vitres
+  - murs
+  - escaliers
+  - champignons
+  - piliers
+  - terre-cuite-emaillee
+
+# Le stick ne marche que dans une zone (claim, plot, île ou région) où le joueur peut construire.
+# Valeur de départ du flag « debug-stick » pour RedProtect, PlotSquared et BentoBox.
+# RedProtect la retient au premier démarrage : ensuite, changez-la dans sa propre configuration.
+# WorldGuard : désactivé de base. /rg flag <région> debug-stick allow pour l'activer.
+flag-par-defaut: true
+
+mondes-interdits: []
+
+# Si un plugin de cette liste est absent, le stick refuse tout.
+# Exemple en survie : [WorldGuard, RedProtect]
+protections-obligatoires: []
+
+delai-ms: 150
+
+# Garde les formes choisies quand un bloc voisin change.
+figer:
+  actif: true
+  max-par-chunk: 256
+
+messages:
+  pas-permission: "<red>Tu n'as pas débloqué le debug stick."
+  interdit-ici: "<red>Tu ne peux pas modifier ce bloc ici."
+  hors-zone: "<red>Le debug stick ne marche que dans une zone protégée à toi."
+  flag-desactive: "<red>Le debug stick est désactivé dans cette zone."
+  bloc-refuse: "<red>Ce bloc n'est pas modifiable."
+  limite: "<red>Trop de blocs figés dans ce chunk."
+  selection: "<yellow><propriete></yellow> : <valeur>"
+  modifie: "<green><propriete></green> → <valeur>"
+  libere: "<green>Ce bloc réagit de nouveau à ses voisins."
+  pas-fige: "<yellow>Ce bloc n'est pas figé."

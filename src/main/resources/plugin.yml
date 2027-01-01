@@ -1,0 +1,20 @@
+name: FreeBuildStick
+version: '${project.version}'
+main: fr.freebuild.debugstick.FreeBuildStick
+api-version: '1.21'
+description: Debug stick de survie qui respecte les protections
+softdepend: [WorldGuard, PlotSquared, RedProtect, BentoBox, CoreProtect]
+commands:
+  fbstick:
+    description: Obtenir ou gérer le debug stick protégé
+    usage: /fbstick [give [joueur]|info|reload]
+permissions:
+  freebuildstick.use:
+    description: Obtenir le debug stick avec /fbstick et s'en servir
+    default: op
+  freebuildstick.admin:
+    description: Donner le stick, recharger, diagnostiquer
+    default: op
+  freebuildstick.bypass:
+    description: Garder le debug stick vanilla, SANS protection
+    default: false
